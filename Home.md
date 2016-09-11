@@ -72,18 +72,19 @@ Unprocessable Entity 请求格式正确，但是由于含有语义错误，无�
 
 缺少必要参数，或参数格式有误，错误以 json 数据返回。 
 
-    {
-        "mobile": [
-            "The mobile format is invalid.",
-            "The mobile must be 11 digits."
-        ],
-        "system": [
-            "The system field is required."
-        ],
-        "code": [
-            "The code must be between 4 and 8 digits."
-        ]
-    }
+	{
+	  "code": 1,
+	  "msg": "The given data failed to pass validation.",
+	  "data": {
+		"system": [
+		  "The selected system is invalid."
+		],
+		"code": [
+		  "The code must be between 4 and 8 digits."
+		]
+	  },
+	  "action": "ValidationException"
+	}
 
 说明：
 
